@@ -47,13 +47,6 @@ export const mockData = {
           "url": "https://panhub.shenzjd.com/",
           "description": "",
           "icon": "https://panhub.shenzjd.com/favicon.ico"
-        },
-        {
-          "id": "site-1790232715945",
-          "name": "订阅共享",
-          "url": "https://proxy.mcii.cc/",
-          "description": "",
-          "icon": "https://www.google.com/s2/favicons?domain=proxy.mcii.cc&sz=128"
         }
       ]
     },
@@ -206,39 +199,11 @@ export const mockData = {
           "icon": "/sitelogo/claude.ai.ico"
         },
         {
-          "id": "site-1755075776168",
-          "name": "豆包",
-          "url": "https://www.doubao.com/chat/",
-          "description": "",
-          "icon": "https://gimg3.baidu.com/topone/src=https%3A%2F%2Fbkimg.cdn.bcebos.com%2Fsmart%2F7dd98d1001e93901213f5b9bfbb543e736d12f2e3846-bkimg-process%2Cv_1%2Crw_1%2Crh_1%2Cmaxl_800%2Cpad_1%3Fx-bce-process%3Dimage%2Fresize%2Cm_pad%2Cw_348%2Ch_348%2Ccolor_ffffff&refer=http%3A%2F%2Fwww.baidu.com&app=2011&size=f200,200&n=0&g=0n&er=404&q=75&fmt=auto&maxorilen2heic=2000000?sec=1755190800&t=2acdc8d7cd0b6f5647fde227b1d591ea"
-        },
-        {
-          "id": "site-1780725349620",
-          "name": "CPA",
-          "url": "http://127.0.0.1:8317/management.html#/login",
-          "description": "",
-          "icon": ""
-        },
-        {
           "id": "site-1780725381874",
           "name": "deepseek",
           "url": "https://platform.deepseek.com",
           "description": "",
           "icon": "https://www.google.com/s2/favicons?domain=platform.deepseek.com&sz=128"
-        },
-        {
-          "id": "site-1787292979904",
-          "name": "黑与白公益站",
-          "url": "https://ai.hybgzs.com/",
-          "description": "",
-          "icon": "https://www.google.com/s2/favicons?domain=ai.hybgzs.com&sz=128"
-        },
-        {
-          "id": "site-1787293000950",
-          "name": "黑与白福利站",
-          "url": "https://cdk.hybgzs.com/dashboard",
-          "description": "",
-          "icon": "https://www.google.com/s2/favicons?domain=cdk.hybgzs.com&sz=128"
         }
       ]
     },
@@ -406,13 +371,6 @@ export const mockData = {
           "icon": "https://www.google.com/s2/favicons?domain=paperme.toolooz.com&sz=128"
         },
         {
-          "id": "site-1755075180996",
-          "name": "软鸭PLAY",
-          "url": "https://moyu.clbug.com/",
-          "description": "",
-          "icon": "\thttps://57cool.oss-cn-chengdu.aliyuncs.com/SoftDuckResourceBank/file/home-bg.png"
-        },
-        {
           "id": "site-1755075114515",
           "name": "4K高清壁纸",
           "url": "https://haowallpaper.com/",
@@ -461,20 +419,6 @@ export const mockData = {
           "url": "https://xn--9kqz23b19z.com",
           "description": "",
           "icon": "https://xn--9kqz23b19z.com/images/logo.png"
-        },
-        {
-          "id": "site-1780132512523",
-          "name": "纯净代理",
-          "url": "https://cliproxy.com/sign-in/",
-          "description": "",
-          "icon": "https://www.google.com/s2/favicons?domain=cliproxy.com&sz=128"
-        },
-        {
-          "id": "site-1780132568369",
-          "name": "邮箱接码平台",
-          "url": "https://mails.luckyous.com/user/login",
-          "description": "",
-          "icon": "https://www.google.com/s2/favicons?domain=mails.luckyous.com&sz=128"
         }
       ]
     },
